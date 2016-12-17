@@ -1,0 +1,11 @@
+Welcome to the Isovist project wiki!
+
+This project is an interview test which is always interesting as to how best to show your code style while still succinctly following the brief.
+
+The task was:
+
+    _Create a console application that displays the current temperature at a location of your choice._
+    _You should use the API at https://openweathermap.org/ to get the current temperature information._
+    _Once you have completed this task, upload the code to GitHub and then send us a link to the repository._
+    _If there are any specific steps or prerequisites required to build and run the project then include these in the readme.md file_
+
